@@ -2,6 +2,7 @@
 
 import sys
 from pathlib import Path
+from collections import Counter
 
 RESOURCES = Path(__file__).resolve().parent.parent / "resources"
 
@@ -10,18 +11,19 @@ def parse(text: str):
     return text.splitlines()
 
 
+def n_most_or_less_frequent(data, n, most_frequent=True) -> int:
+    counts = Counter(data)
+    return sorted(counts, key=lambda item: counts[item], reverse=most_frequent)[:n]
+
+
 def part1(data) -> int:
-    things = {x: data.count(x) for x in data}
-    thing_and_times = things.items()
-    b = sorted(thing_and_times, key=lambda x: x[1], reverse=True)
-    return int(b[0][0]) * int(b[1][0]) * int(b[2][0])
+    first, second, third = n_most_or_less_frequent(data, 3)
+    return int(first) * int(second) * int(third)
 
 
 def part2(data) -> int:
-    things = {x: data.count(x) for x in data}
-    thing_and_times = things.items()
-    b = sorted(thing_and_times, key=lambda x: x[1])
-    return int(b[0][0]) * int(b[1][0]) * int(b[2][0])
+    first, second, third = n_most_or_less_frequent(data, 3, False)
+    return int(first) * int(second) * int(third)
 
 
 def main() -> None:
