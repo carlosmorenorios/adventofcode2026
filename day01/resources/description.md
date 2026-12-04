@@ -44,7 +44,7 @@ In this list, the three most common IDs are 76, 57, and 43. Surely, these are th
 
 Analyze your list of IDs. What do you get if you multiply together the three IDs which appear most often?
 
-Your puzzle answer was 129518750.
+Your puzzle answer was xxxxxxxxx.
 
 --- Part Two ---
 That worked perfectly! The Elves quickly locate all the contraptions, apparatuses, and gizmos they need.
@@ -55,7 +55,7 @@ This time, you'll need to identify the three least common IDs in the list. In th
 
 Analyze your list of IDs again. What do you get if you multiply together the three IDs which appear least often?
 
-Your puzzle answer was 284756420.
+Your puzzle answer was xxxxxxxxx.
 
 Both parts of this puzzle are complete! They provide two gold stars: **
 
